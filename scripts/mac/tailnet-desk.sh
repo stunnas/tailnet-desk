@@ -25,10 +25,10 @@ TD_LISTEN_WAIT=30                           # seconds the check waits for RustDe
 TD_SIGNIN_WAIT=600                          # seconds install-host.sh waits for the Tailscale sign-in (its header and docs/host-mac.md say 10 minutes)
 TD_SERVICE_WAIT=600                         # seconds install-host.sh waits for RustDesk's system service (its header and docs/host-mac.md say 10 minutes)
 TD_RUSTDESK_REPO='rustdesk/rustdesk'        # the official GitHub repo; downloads come only from its releases
-# Released 2026-11-09. Bump together with both SHA-256 values, then re-test and update the README's Status.
-TD_RUSTDESK_VERSION='1.5.3'
-TD_RUSTDESK_SHA256_ARM64='e6d30fa1633d772c48935907c208ca4e555a856fb2038af3aaa87a327c29360b'
-TD_RUSTDESK_SHA256_X86_64='74d06e6b2e273a128e8d36313e30d47db2063f453a4235ed4d9e5cdfdf9be538'
+# Released 2026-12-08. Bump together with both SHA-256 values, then re-test and update the README's Status.
+TD_RUSTDESK_VERSION='1.5.5'
+TD_RUSTDESK_SHA256_ARM64='9ba7e31579d205f8e45aa2701f476f0bd42800f816a98167adec51202c98eb0a'
+TD_RUSTDESK_SHA256_X86_64='394f9951c073bc5c6e26a99fe91da84f97287fb4ba933f626bd1afeb90a0120c'
 TD_RUSTDESK_TEAM='HZF9JMC8YN'               # Apple Developer ID team that signs RustDesk's app and disk images
 TD_RUSTDESK_APP='/Applications/RustDesk.app'
 # RustDesk's startup items, which its Install button ("For starting on boot") creates. Without them, "Start service"
@@ -36,11 +36,11 @@ TD_RUSTDESK_APP='/Applications/RustDesk.app'
 TD_RUSTDESK_AGENT='/Library/LaunchAgents/com.carriez.RustDesk_server.plist'
 TD_RUSTDESK_DAEMON='/Library/LaunchDaemons/com.carriez.RustDesk_service.plist'
 TD_TAILSCALE_APP='/Applications/Tailscale.app'
-# Tailscale's Standalone installer from its own package server. Released 2026-10-28: the same version the Windows
+# Tailscale's Standalone installer from its own package server. Released 2026-12-11: the same version the Windows
 # script installs from Tailscale's MSI (tests/mac checks it). Bump together with the SHA-256; afterwards Tailscale's
 # updater applies.
-TD_TAILSCALE_VERSION='1.104.4'
-TD_TAILSCALE_PKG_SHA256='ee8800f6597acd040ab45f3fece21cb89fb691968a6a2e2a30d1f2f2707b41d2'
+TD_TAILSCALE_VERSION='1.106.5'
+TD_TAILSCALE_PKG_SHA256='69f0bc28f15215b8b48b8406683c690980624ef04e7dd665c150d2cd8bd7d5ba'
 TD_TAILSCALE_PKG_BASE='https://pkgs.tailscale.com/stable'
 TD_TAILSCALE_TEAM='W5364U7YZB'              # Apple Developer ID team that signs Tailscale's app and installer
 TD_TAILSCALE_V4='100.64.0.0/10'             # Tailscale's IPv4 range
